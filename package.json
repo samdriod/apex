@@ -1,0 +1,20 @@
+{
+  "name": "apex-data-systems",
+  "version": "1.0.0",
+  "description": "Landing page for Apex Data Systems - B2B data automation consultancy",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "data automation",
+    "dashboards",
+    "B2B"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
